@@ -1,6 +1,6 @@
 [target.'cfg(all(target_arch = "arm", target_os = "none"))']
 # replace your chip as listed in `probe-rs chip list`
-runner = "probe-rs run --chip STM32WLE5JCIx"
+runner = "probe-rs run --chip STM32WL55JC"
 
 [build]
 target = "thumbv7em-none-eabi"

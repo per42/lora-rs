@@ -1,0 +1,31 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cargo",
+			"command": "build",
+			"args": [
+				"--bin",
+				"lora_p2p_send"
+			],
+			"problemMatcher": [
+				"$rustc"
+			],
+			"group": "build",
+			"label": "rust: cargo build --bin lora_p2p_send"
+		},
+		{
+			"type": "cargo",
+			"command": "build",
+			"args": [
+				"--bin",
+				"lora_p2p_receive"
+			],
+			"problemMatcher": [
+				"$rustc"
+			],
+			"group": "build",
+			"label": "rust: cargo build --bin lora_p2p_receive"
+		}
+	]
+}

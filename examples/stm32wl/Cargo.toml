@@ -8,7 +8,7 @@ license = "MIT OR Apache-2.0"
 # Change stm32wle5jc to your chip name, if necessary. Also update .cargo/config.toml
 embassy-stm32 = { version = "0.2.0", features = [
     "defmt",
-    "stm32wle5jc",
+    "stm32wl55jc-cm4",
     "time-driver-any",
     "memory-x",
     "unstable-pac",
